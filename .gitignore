@@ -1,0 +1,8 @@
+.idea/
+android/
+node_modules/
+*.jks
+*.keystore
+.env
+.env.*
+p3tube-server/node_modules/
